@@ -127,3 +127,6 @@ variables.env
 node_modules/
 queue-data/
 *.bak*
+# Auto-enforced GX10 baseline hygiene
+.venv*/
+.audit-deps/
